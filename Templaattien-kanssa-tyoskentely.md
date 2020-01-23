@@ -16,3 +16,11 @@ $post_year = date("Y", strtotime($post_date));
 $post_month = date("m", strtotime($post_date));
 $post_day = date("j", strtotime($post_date));
 ```
+
+### Postauksen tiedot näkyviin
+```
+<?php
+    global $post;
+    print_r($post)
+?>
+```
